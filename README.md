@@ -5,6 +5,7 @@
 | [First Principles Tutor](.agents/skills/first-principles-tutor/SKILL.md) | Derive a concept from its prerequisites, test it with counterexamples, and record progress in a Markdown tracker that can resume in another chat. |
 | [Socratic Tutor](.agents/skills/socratic-tutor/SKILL.md) | Work toward mastery through diagnostic questions, a 0–5 skill map, spaced review, and a final assessment. |
 | [iOS Scroll Edge Glass](.agents/skills/ios-scroll-edge-glass/SKILL.md) | Build translucent SwiftUI bars and keep scroll content reachable across safe areas and keyboard changes. |
+| [OCaml Performance](.agents/skills/ocaml-performance/SKILL.md) | Measure and reduce OCaml latency, allocation, GC pressure, ctypes overhead, and collection hot-path costs. |
 
 ## Use in Codex
 
