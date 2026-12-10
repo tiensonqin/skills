@@ -6,6 +6,7 @@
 | [Socratic Tutor](.agents/skills/socratic-tutor/SKILL.md) | Work toward mastery through diagnostic questions, a 0–5 skill map, spaced review, and a final assessment. |
 | [iOS Scroll Edge Glass](.agents/skills/ios-scroll-edge-glass/SKILL.md) | Build translucent SwiftUI bars and keep scroll content reachable across safe areas and keyboard changes. |
 | [OCaml Performance](.agents/skills/ocaml-performance/SKILL.md) | Measure and reduce OCaml latency, allocation, GC pressure, ctypes overhead, and collection hot-path costs. |
+| [Verification](.agents/skills/verification/SKILL.md) | Find implementation bugs with Lean 4 and Veil, then verify fixes against the runtime. |
 
 ## Use in Codex
 
